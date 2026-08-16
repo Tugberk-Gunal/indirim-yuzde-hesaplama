@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İndirim Hesaplama</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="calculator">
+
+        <h1> İndirim Hesaplama</h1>
+
+        <div class="field">
+
+            <label for="price">Normal Fiyat</label>
+
+            <input
+                id="price"
+                type="text"
+                placeholder="0">
+
+        </div>
+
+        <div class="field">
+
+            <label for="discount">İndirim Oranı (%)</label>
+
+            <input
+                id="discount"
+                type="number"
+                min="0"
+                max="100"
+                placeholder="0">
+
+        </div>
+
+        <div class="quick-buttons">
+
+            <button type="button" data-value="5">%5</button>
+            <button type="button" data-value="10">%10</button>
+            <button type="button" data-value="15">%15</button>
+            <button type="button" data-value="20">%20</button>
+            <button type="button" data-value="25">%25</button>
+
+        </div>
+
+        <div class="buttons">
+
+            <button id="calculateBtn">
+                Hesapla
+            </button>
+
+            <button id="clearBtn">
+                Temizle
+            </button>
+
+        </div>
+
+        <div class="result">
+
+            <div class="result-row">
+
+                <span>İndirim Tutarı</span>
+
+                <strong id="discountAmount">
+                    0,00 TL
+                </strong>
+
+            </div>
+
+            <div class="result-row">
+
+                <span>İndirimli Fiyat</span>
+
+                <strong id="finalPrice">
+                    0,00 TL
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
