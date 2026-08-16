@@ -91,6 +91,10 @@ input:focus {
     cursor: pointer;
 }
 
+ .quick-buttons button:hover{   
+    background-color: #d9d9d9;
+}     
+
 .buttons {
     display: flex;
 
@@ -117,8 +121,18 @@ input:focus {
     background: #2563eb;
 }
 
+#calculateBtn:hover{
+background-color: #2133ff;
+}
+
 #clearBtn {
     background: #dc2626;
+    
+}
+#clearBtn:hover {
+
+    background-color:rgba(167, 0, 0, 0.923) ;
+    
 }
 
 .result {
